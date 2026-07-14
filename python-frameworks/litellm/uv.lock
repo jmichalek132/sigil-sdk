@@ -357,7 +357,7 @@ name = "exceptiongroup"
 version = "1.3.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "typing-extensions", marker = "python_full_version < '3.13'" },
+    { name = "typing-extensions" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/50/79/66800aadf48771f6b62f7eb014e352e5d06856655206165d775e675a02c9/exceptiongroup-1.3.1.tar.gz", hash = "sha256:8b412432c6055b0b7d14c310000ae93352ed6754f70fa8f7c34141f91c4e3219", size = 30371, upload-time = "2025-11-21T23:01:54.787Z" }
 wheels = [
@@ -1970,7 +1970,7 @@ wheels = [
 
 [[package]]
 name = "sigil-sdk"
-version = "0.9.0"
+version = "0.9.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "grpcio" },
@@ -1980,15 +1980,16 @@ dependencies = [
     { name = "opentelemetry-proto" },
     { name = "opentelemetry-sdk" },
     { name = "protobuf" },
+    { name = "pyyaml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/13/e9/0b10c59026fa0a8c709bca2331a920633d827ae5c745f0228369c7a7f414/sigil_sdk-0.9.0.tar.gz", hash = "sha256:8ddefb7e69cbbae8dfea25399af8a89f5f5029b19ec64c97dc5ca42dde9d082a", size = 142466, upload-time = "2026-06-12T21:21:53.047Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/8e/5c/76f6c6d3ec8913ea960b33f0d95201b8f44963c19321ac0f2e4785895a6e/sigil_sdk-0.9.3.tar.gz", hash = "sha256:c805fbb343e4000a551d7bdb287cca590876bede7ee42a888a6ee0991e289730", size = 157761, upload-time = "2026-07-13T11:06:07.703Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/46/54/3fa80cb60c4e02c82427b3b9f1b99abf7d04ab5a816435e088d6cec5cb00/sigil_sdk-0.9.0-py3-none-any.whl", hash = "sha256:aa223574d0f2082ea00b3c67a90497189ab5c4ab2ca99303f774fa48bab432e6", size = 94039, upload-time = "2026-06-12T21:21:51.903Z" },
+    { url = "https://files.pythonhosted.org/packages/3a/59/f258f935def1235248190a091ac3ea2a056ed0cfaf36b5c94a0caf67ce02/sigil_sdk-0.9.3-py3-none-any.whl", hash = "sha256:9d5e979e714c792a5a5419d8cf778a193e0863a246a56481c5d61098a8b29648", size = 108771, upload-time = "2026-07-13T11:06:05.736Z" },
 ]
 
 [[package]]
 name = "sigil-sdk-litellm"
-version = "0.9.0"
+version = "0.9.3"
 source = { editable = "." }
 dependencies = [
     { name = "litellm" },
@@ -2006,7 +2007,7 @@ requires-dist = [
     { name = "litellm", specifier = ">=1.82.3,!=1.82.7,!=1.82.8" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.2.0" },
     { name = "pytest-asyncio", marker = "extra == 'dev'", specifier = ">=0.24.0" },
-    { name = "sigil-sdk", specifier = ">=0.9.0" },
+    { name = "sigil-sdk", specifier = ">=0.9.3" },
 ]
 provides-extras = ["dev"]
 
